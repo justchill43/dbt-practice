@@ -1,0 +1,86 @@
+[0m20:55:14.650462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11324df40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1142d6460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1142d6280>]}
+
+
+============================== 20:55:14.658627 | 1bdbc2c8-54ae-4188-86a4-9a778544efc4 ==============================
+[0m20:55:14.658627 [info ] [MainThread]: Running with dbt=1.10.11
+[0m20:55:14.659698 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'version_check': 'True', 'warn_error': 'None', 'log_cache_events': 'False', 'profiles_dir': '/Users/yadashiva/.dbt', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'invocation_command': 'dbt init dbt_postgres_project', 'log_format': 'default', 'indirect_selection': 'eager', 'empty': 'None', 'cache_selected_only': 'False', 'quiet': 'False', 'use_colors': 'True', 'no_print': 'None', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'log_path': 'logs', 'use_experimental_parser': 'False', 'printer_width': '80'}
+[0m20:55:14.697944 [debug] [MainThread]: Starter project path: /Users/yadashiva/Documents/projects_Execute/dbt_learn_project/dbt-env/lib/python3.9/site-packages/dbt/include/starter_project
+[0m20:55:14.716720 [info ] [MainThread]: 
+Your new dbt project "dbt_postgres_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m20:55:14.718115 [info ] [MainThread]: Setting up your profile.
+[0m20:56:49.641337 [info ] [MainThread]: Profile dbt_postgres_project written to /Users/yadashiva/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m20:56:49.651130 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 95.14284, "process_in_blocks": "0", "process_kernel_time": 0.606943, "process_mem_max_rss": "94027776", "process_out_blocks": "0", "process_user_time": 2.50076}
+[0m20:56:49.652167 [debug] [MainThread]: Command `dbt init` succeeded at 20:56:49.651968 after 95.14 seconds
+[0m20:56:49.652844 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11324df40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113cf5310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114720880>]}
+[0m20:56:49.653538 [debug] [MainThread]: Flushing usage events
+[0m20:56:50.600074 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:57:03.422513 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103be0f40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c69490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c692b0>]}
+
+
+============================== 20:57:03.430417 | 8048a3f7-525c-4a0e-b070-0bf31bc44749 ==============================
+[0m20:57:03.430417 [info ] [MainThread]: Running with dbt=1.10.11
+[0m20:57:03.431614 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'partial_parse': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'version_check': 'True', 'log_format': 'default', 'target_path': 'None', 'cache_selected_only': 'False', 'profiles_dir': '/Users/yadashiva/.dbt', 'write_json': 'True', 'static_parser': 'True', 'printer_width': '80', 'no_print': 'None', 'fail_fast': 'False', 'invocation_command': 'dbt debug', 'empty': 'None', 'use_colors': 'True', 'debug': 'False', 'introspect': 'True', 'log_path': 'logs'}
+[0m20:57:03.465340 [info ] [MainThread]: dbt version: 1.10.11
+[0m20:57:03.466523 [info ] [MainThread]: python version: 3.9.13
+[0m20:57:03.467479 [info ] [MainThread]: python path: /Users/yadashiva/Documents/projects_Execute/dbt_learn_project/dbt-env/bin/python3
+[0m20:57:03.468736 [info ] [MainThread]: os info: macOS-15.6.1-x86_64-i386-64bit
+[0m20:57:03.588860 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m20:57:03.589850 [info ] [MainThread]: Using profiles dir at /Users/yadashiva/.dbt
+[0m20:57:03.590992 [info ] [MainThread]: Using profiles.yml file at /Users/yadashiva/.dbt/profiles.yml
+[0m20:57:03.591934 [info ] [MainThread]: Using dbt_project.yml file at /Users/yadashiva/Documents/projects_Execute/dbt_learn_project/dbt_postgres_project/dbt_project.yml
+[0m20:57:03.592745 [info ] [MainThread]: Configuration:
+[0m20:57:03.593548 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m20:57:03.594347 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m20:57:03.595175 [info ] [MainThread]: Required dependencies:
+[0m20:57:03.596212 [debug] [MainThread]: Executing "git --help"
+[0m20:57:03.651482 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:57:03.653222 [debug] [MainThread]: STDERR: "b''"
+[0m20:57:03.654726 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:57:03.655382 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m20:57:03.656383 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m20:57:03.657153 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "dbtlearn", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+
+[0m20:57:03.657950 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/yadashiva/Documents/projects_Execute/dbt_learn_project/dbt_postgres_project/dbt_project.yml> not found
+
+[0m20:57:03.663176 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.37865806, "process_in_blocks": "0", "process_kernel_time": 0.50845, "process_mem_max_rss": "95010816", "process_out_blocks": "0", "process_user_time": 2.515782}
+[0m20:57:03.664174 [debug] [MainThread]: Command `dbt debug` failed at 20:57:03.663962 after 0.38 seconds
+[0m20:57:03.665074 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103be0f40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c142e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c1eb80>]}
+[0m20:57:03.666175 [debug] [MainThread]: Flushing usage events
+[0m20:57:03.750466 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:50:34.755406 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109c73040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10acf45b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10acf43d0>]}
+
+
+============================== 22:50:34.763074 | 43095737-4b70-4feb-a1a6-a3b64b92adac ==============================
+[0m22:50:34.763074 [info ] [MainThread]: Running with dbt=1.10.11
+[0m22:50:34.781819 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt run', 'debug': 'False', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'static_parser': 'True', 'printer_width': '80', 'target_path': 'None', 'partial_parse': 'True', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'warn_error': 'None', 'log_path': 'logs', 'empty': 'False', 'quiet': 'False', 'introspect': 'True', 'no_print': 'None', 'profiles_dir': '/Users/yadashiva/.dbt', 'version_check': 'True', 'write_json': 'True', 'use_colors': 'True', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False'}
+[0m22:50:34.783785 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/yadashiva/Documents/projects_Execute/dbt_learn_project/dbt_postgres_project/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:50:34.842261 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.24742764, "process_in_blocks": "0", "process_kernel_time": 0.526716, "process_mem_max_rss": "91090944", "process_out_blocks": "0", "process_user_time": 1.934584}
+[0m22:50:34.843201 [debug] [MainThread]: Command `dbt run` failed at 22:50:34.843024 after 0.25 seconds
+[0m22:50:34.843735 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109c73040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10acf40d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10acf45b0>]}
+[0m22:50:34.844225 [debug] [MainThread]: Flushing usage events
+[0m22:50:35.756846 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,56 @@
+version: 2
+
+sources:
+  - name: public       # this is just a logical name in dbt
+    schema: public        # actual schema in Postgres
+    tables:
+      - name: raw_customers
+      - name: raw_orders
+      - name: raw_payments
+
+
+models:
+  - name: stg_customers
+    description: "pulling customers data loading"
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+      - name: email
+        tests:
+          - not_null
+
+  - name: stg_orders
+    description: "Cleaned orders data"
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - unique
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['shipped', 'processing', 'cancelled']
+
+  - name: stg_payments
+    description: "Cleaned payments data"
+    columns:
+      - name: payment_id
+        tests:
+          - not_null
+          - unique
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['success', 'failed', 'pending']
+  - name: eph_customers
+    description: "Cleaned customers data"
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+      - name: email
+        tests:
+          - not_null
